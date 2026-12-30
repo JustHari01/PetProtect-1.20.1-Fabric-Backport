@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "petprotect",
+  "version": "2.0.0+1.20.1-unofficial.1",
+  "name": "PetProtect (UNOFFICIAL)",
+  "description": "Configurable protection for tamed pets on Fabric 1.20.1.",
+  "authors": [
+    "sylvxa"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/PetProtect-1.20.1-Fabric-Backport",
+    "homepage": "https://modrinth.com/mod/petprotect"
+  },
+  "license": "MIT",
+  "icon": "assets/petprotect/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "lol.sylvie.petprotect.PetProtectFabric"
+    ]
+  },
+  "mixins": [
+    "petprotect.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*"
+  }
+}
