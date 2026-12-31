@@ -24,4 +24,3 @@ Horses use a different class and are outside this mod's scope. Other mods may im
 
 Run gradle build with Gradle 8.14.3 and JDK 21. The release JAR targets Java 17. This backport hooks the 1.20.1 Entity invulnerability method and checks player targets explicitly.
 
-AI tools assisted with porting, testing, icon design and documentation.
